@@ -23,8 +23,8 @@ before running the script if it is not already available.
 ## Project files
 
 - `analysis/social_media_analysis.R` — analysis code and plots.
-- `reports/` — space for the findings PDF and other project outputs when ready.
+- [`reports/The_Effect_of_Social_Media_on_Students_Mental_Health.pdf`](reports/The_Effect_of_Social_Media_on_Students_Mental_Health.pdf) —
+  the complete findings report.
 
-No findings PDF or dataset has been added yet. Before publishing data or
-results, confirm that the data may be shared publicly and does not contain
-personal or identifying information.
+No dataset has been added yet. Before publishing data, confirm that it may be
+shared publicly and does not contain personal or identifying information.

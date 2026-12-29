@@ -1,4 +1,4 @@
 # Reports
 
-The findings PDF will be added here when it is ready. No report has been
-published yet.
+The findings report is
+[`The_Effect_of_Social_Media_on_Students_Mental_Health.pdf`](The_Effect_of_Social_Media_on_Students_Mental_Health.pdf).
